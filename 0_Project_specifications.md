@@ -33,5 +33,6 @@ We want to use this application to...
 - Add ads to favorites
 
 ## Tools
-- GitHub	https://github.com/melohan/swiss_student_location 
-- IceScrum	https://icescrum.cpnv.ch/p/PRW3SSL/#/project 
+GitHub	https://github.com/melohan/swiss_student_location 
+
+IceScrum	https://icescrum.cpnv.ch/p/PRW3SSL/#/project 
