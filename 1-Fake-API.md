@@ -46,7 +46,7 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
 ```
 # Form data
 
-We imagine here that there will be either a choice list or an autocomplete in a form.
+These data will be required for listboxes or autocomplete textboxes in a form.
 
 ## Real estate types
 
