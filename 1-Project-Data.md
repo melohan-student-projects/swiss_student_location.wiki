@@ -1,8 +1,8 @@
 Initially, we wanted to use data from the Immoscout24 API. We ran into problems and eventually decided to generate the data ourselves from a FakeAPI that generates JSON. 
 This Wiki page describes the data expected by the API
 
-# Real estate data
-
+# Real estate data 
+> Data from API
 Below is the complete structure of a property advertisement.
 We consider that we can submit a request according to these criteria:
 Zone             : `canton`, `zip`, `street`, `real estate near a school address`
@@ -45,7 +45,7 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
 }
 ```
 # Form data
-
+> From config file in project
 These data will be required for listboxes or autocomplete textboxes in a form.
 
 ## Real estate types
@@ -59,7 +59,7 @@ These data will be required for listboxes or autocomplete textboxes in a form.
 ```
 
 ## Canton
-
+> From config file in project
 ```JSON
 {
   "ZH": "Zürich",
@@ -92,7 +92,8 @@ These data will be required for listboxes or autocomplete textboxes in a form.
 ```
 ## School establishment
 
-> Short example
+> Data from API in order to add schools manually in the future.
+
 ```JSON
 {
   "0": {
