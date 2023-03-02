@@ -1,5 +1,24 @@
-Initially, we wanted to use data from the Immoscout24 API. We ran into problems and eventually decided to generate the data ourselves from a FakeAPI that generates JSON. 
+
 This Wiki page describes the data expected by the API
+
+# Fake API
+Initially, we wanted to use data from the Immoscout24 API. We ran into problems and eventually decided to generate the data ourselves from a FakeAPI that generates JSON. 
+
+# Real estate paths
+
+| Description  | Paths  |  
+|---|---|
+| One real estate ad |`GET /realestate/{id}`  |
+| All real estate ads  | `GET /realestate`  | 
+| All real estate ads in Vaud  |`GET /realestate?canton=vaud`  |
+| All real estate between 500 CHF and 800 CHF | `GET /realestate?min_rent=500&max_rent=800` |
+| Combinations of the criteria listed above | `GET /realestate?rent_min=500&rent_max=800&canton=vaud&type=studio` | 
+
+# School establishment
+| Description  | Paths  |  
+|---|---|
+| One school  | `GET /schools/{id}` |
+
 
 # Real estate data 
 > Data from API
@@ -11,6 +30,12 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
 ```JSON
 {
   "id" : 1,
+  "advertisement": {
+    "contact": "jane.doe@example.com",
+    "ad_date": "02-03-2023",
+    "real_estate_date": "01-05-2023",
+    "author": "COGESTIM SA"
+  }
   "address": {
     "canton": "Vaud",
     "zip": "1450",
@@ -35,12 +60,6 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
     "flat_sharing": false,
     "parking_available": true,
     "parking_rent": 100
-  },
-  "advertisement": {
-    "contact": "jane.doe@example.com",
-    "ad_date": "02-03-2023",
-    "real_estate_date": "01-05-2023",
-    "author": "COGESTIM SA"
   }
 }
 ```
