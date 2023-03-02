@@ -44,7 +44,11 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
   }
 }
 ```
-# Real estate types
+# Form data
+
+We imagine here that there will be either a choice list or an autocomplete in a form.
+
+## Real estate types
 
 ```JSON
 {
@@ -54,7 +58,7 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
 }
 ```
 
-# Canton list
+## Canton
 
 ```JSON
 {
@@ -86,6 +90,8 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
   "JU": "Jura"
 }
 ```
+## School establishment
 
+```JSON
 
-
+```
