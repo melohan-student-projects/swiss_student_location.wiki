@@ -1,1 +1,91 @@
-Welcome
+Initially, we wanted to use data from the Immoscout24 API. We ran into problems and eventually decided to generate the data ourselves from a FakeAPI that generates JSON. 
+This Wiki page describes the data expected by the API
+
+# Real estate data
+
+Below is the complete structure of a property advertisement.
+We consider that we can submit a request according to these criteria:
+Zone             : `canton`, `zip`, `street`, `real estate near a school address`
+Rental properties: `availability_date`, `type`, `surface`, range between two `rent`, `furnished`, `parking_available`, `flat_sharing`
+
+```JSON
+{
+  "id" : 1,
+  "address": {
+    "canton": "Vaud",
+    "zip": "1450",
+    "city" : "Sainte-Croix",
+    "street": "Rue du Midi",
+    "postcode": "8"
+  },
+  "coordinates": {
+    "longitude": "41.40338",
+    "latitude": " 2.17403"
+  },
+  "rental_properties": {
+    "status": "available",
+    "availability_date": "01-05-2023",
+    "type": "studio",
+    "description": "Les charges comprennent 50CHF pour l'abonnement internet et la TV.",
+    "surface": 25.0,
+    "rooms": 1.5,
+    "furnished": true,
+    "rent": 700,
+    "charges": 200,
+    "flat_sharing": false,
+    "parking_available": true,
+    "parking_rent": 100
+  },
+  "advertisement": {
+    "contact": "jane.doe@example.com",
+    "ad_date": "02-03-2023",
+    "real_estate_date": "01-05-2023",
+    "author": "COGESTIM SA"
+  }
+}
+```
+# Real estate types
+
+```JSON
+{
+  "0": "studio",
+  "1": "room",
+  "2": "flat"
+}
+```
+
+# Canton list
+
+```JSON
+{
+  "ZH": "Zürich",
+  "BE": "Bern",
+  "LU": "Luzern",
+  "UR": "Uri",
+  "SZ": "Schwyz",
+  "OW": "Obwalden",
+  "NW": "Nidwalden",
+  "GL": "Glarus",
+  "ZG": "Zug",
+  "FR": "Fribourg",
+  "SO": "Solothurn",
+  "BS": "Basel-Stadt",
+  "BL": "Basel-Landschaft",
+  "SH": "Schaffhausen",
+  "AR": "Appenzell Ausserrhoden",
+  "AI": "Appenzell Innerrhoden",
+  "SG": "St. Gallen",
+  "GR": "Graubünden",
+  "AG": "Aargau",
+  "TG": "Thurgau",
+  "TI": "Ticino",
+  "VD": "Vaud",
+  "VS": "Valais",
+  "NE": "Neuchâtel",
+  "GE": "Genève",
+  "JU": "Jura"
+}
+```
+
+
+
