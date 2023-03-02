@@ -92,6 +92,29 @@ We imagine here that there will be either a choice list or an autocomplete in a 
 ```
 ## School establishment
 
+> Short example
 ```JSON
-
+{
+  "0": {
+    "acronym": "ETML",
+    "full_name": "Ecole Technique, Ecole des métiers de Lausanne",
+    "code": "1004",
+    "city": "Lausanne",
+    "canton": "VD"
+  },
+  "1": {
+    "acronym": "CPNV",
+    "full_name": "Centre professionnel du Nord vaudois",
+    "code": "1406",
+    "city": "Yverdon-les-Bains",
+    "canton": "VD"
+  },
+  "2": {
+    "acronym": "HE-Arc",
+    "full_name": "Haute école d'ingénierie et d'architecture de Fribourg",
+    "code": "1029",
+    "city": "Fribourg",
+    "canton": "FR"
+  }
+}
 ```
