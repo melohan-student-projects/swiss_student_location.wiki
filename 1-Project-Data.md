@@ -4,8 +4,10 @@ This Wiki page describes the data expected by the API
 # Fake API
 Initially, we wanted to use data from the Immoscout24 API. We ran into problems and eventually decided to generate the data ourselves from a FakeAPI that generates JSON. 
 
-# Real estate paths
 
+## Real estate
+
+### Paths
 | Description  | Paths  |  
 |---|---|
 | One real estate ad |`GET /realestate/{id}`  |
@@ -14,14 +16,8 @@ Initially, we wanted to use data from the Immoscout24 API. We ran into problems 
 | All real estate between 500 CHF and 800 CHF | `GET /realestate?min_rent=500&max_rent=800` |
 | Combinations of the criteria listed above | `GET /realestate?rent_min=500&rent_max=800&canton=vaud&type=studio` | 
 
-# School establishment
-| Description  | Paths  |  
-|---|---|
-| One school  | `GET /schools/{id}` |
 
-
-# Real estate data 
-> Data from API
+### Data 
 Below is the complete structure of a property advertisement.
 We consider that we can submit a request according to these criteria:
 Zone             : `canton`, `zip`, `street`, `real estate near a school address`
@@ -63,11 +59,50 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
   }
 }
 ```
-# Form data
-> From config file in project
-These data will be required for listboxes or autocomplete textboxes in a form.
 
-## Real estate types
+## School establishment
+
+### Paths
+
+| Description  | Paths  |  
+|---|---|
+| One school  | `GET /schools/{id}` |
+| All schools | `GET /schools       |
+| One school get by acronym | `GET /schools?acronym=cpnv`|
+
+### Data
+
+```JSON
+{
+  "0": {
+    "acronym": "ETML",
+    "full_name": "Ecole Technique, Ecole des métiers de Lausanne",
+    "code": "1004",
+    "city": "Lausanne",
+    "canton": "VD"
+  },
+  "1": {
+    "acronym": "CPNV",
+    "full_name": "Centre professionnel du Nord vaudois",
+    "code": "1406",
+    "city": "Yverdon-les-Bains",
+    "canton": "VD"
+  },
+  "2": {
+    "acronym": "HE-Arc",
+    "full_name": "Haute école d'ingénierie et d'architecture de Fribourg",
+    "code": "1029",
+    "city": "Fribourg",
+    "canton": "FR"
+  }
+}
+```
+
+
+## Form data
+These data should come from a config file in the project. It will be required for listboxes or autocomplete textboxes in a form.
+
+### Real estate types
 
 ```JSON
 {
@@ -77,7 +112,7 @@ These data will be required for listboxes or autocomplete textboxes in a form.
 }
 ```
 
-## Canton
+### Canton
 > From config file in project
 ```JSON
 {
@@ -107,34 +142,5 @@ These data will be required for listboxes or autocomplete textboxes in a form.
   "NE": "Neuchâtel",
   "GE": "Genève",
   "JU": "Jura"
-}
-```
-## School establishment
-
-> Data from API in order to add schools manually in the future.
-
-```JSON
-{
-  "0": {
-    "acronym": "ETML",
-    "full_name": "Ecole Technique, Ecole des métiers de Lausanne",
-    "code": "1004",
-    "city": "Lausanne",
-    "canton": "VD"
-  },
-  "1": {
-    "acronym": "CPNV",
-    "full_name": "Centre professionnel du Nord vaudois",
-    "code": "1406",
-    "city": "Yverdon-les-Bains",
-    "canton": "VD"
-  },
-  "2": {
-    "acronym": "HE-Arc",
-    "full_name": "Haute école d'ingénierie et d'architecture de Fribourg",
-    "code": "1029",
-    "city": "Fribourg",
-    "canton": "FR"
-  }
 }
 ```
