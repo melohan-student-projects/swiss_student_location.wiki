@@ -12,7 +12,7 @@ Initially, we wanted to use data from the Immoscout24 API. We ran into problems 
 |---|---|
 | One real estate ad |`GET /realestate/{id}`  |
 | All real estate ads  | `GET /realestate`  | 
-| All real estate ads in Vaud  |`GET /realestate?canton=vaud`  |
+| All real estate ads in Vaud  |`GET /address.canton=Vaud`  |
 | All real estate between 500 CHF and 800 CHF | `GET /realestate?min_rent=500&max_rent=800` |
 | Combinations of the criteria listed above | `GET /realestate?rent_min=500&rent_max=800&canton=vaud&type=studio` | 
 
