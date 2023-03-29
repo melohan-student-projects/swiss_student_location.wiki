@@ -11,6 +11,7 @@ This project uses a compilation tool called Babel to facilitate imports. The con
 | '@utils'         | './src/utils'                           |
 | '@assets'        | './src/assets'                          |
 | '@pages'         | './src/pages'                           |
+| '@models'        | './src/models'                          |
 
 ### Example
 To import a function or a variable from a file contained in `src` directory:
