@@ -74,7 +74,6 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
 "[/src/assets/images/photos/apartment1_5.jpg](http://localhost:3000/src/assets/images/photos/apartment1_5.jpg)"
 ]
 }
-}
 ```
 
 ## School establishment
