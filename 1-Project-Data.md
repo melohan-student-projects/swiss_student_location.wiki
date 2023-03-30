@@ -118,3 +118,13 @@ Example
   }
 ]
 ```
+
+### Criteria
+```JSON
+[
+  {
+    "name": "Meublé",
+    "value": "furnished"
+  }
+]
+```
