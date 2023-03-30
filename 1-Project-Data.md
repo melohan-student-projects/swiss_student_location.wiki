@@ -4,6 +4,8 @@ This Wiki page describes the data expected by the API
 # Fake API
 Initially, we wanted to use data from the Immoscout24 API. We ran into problems and eventually decided to generate the data ourselves from a FakeAPI that generates JSON. 
 
+Please refer to our [API repository to install it](https://github.com/melohan/api_swiss_student_location)
+
 
 ## Real estate
 
