@@ -12,6 +12,7 @@ This project uses a compilation tool called Babel to facilitate imports. The con
 | '@assets'        | './src/assets'                          |
 | '@pages'         | './src/pages'                           |
 | '@models'        | './src/models'                          |
+| '@services'      | './src/services'                        |
 
 ### Example
 To import a function or a variable from a file contained in `src` directory:
@@ -27,19 +28,11 @@ import {auth} from "@config/firebase";
 
 ## Jest
 
-The mechanism is similar with the Jest test framework, it is contained in the `jest.config.js` file.
-
-| Alias            | Path                                          |
-|------------------|-----------------------------------------------|
-| `^@components/(.*)$` | `swiss_student_location/src/components/$1`  |
-| `^@config/(.*)$`     | `swiss_student_location/src/config/$1`      |
-| `^@utils/(.*)$`      | `swiss_student_location/src/utils/$1`       |
-| `^@assets/(.*)$`     | `swiss_student_location/src/assets/$1`      |
-| `^@pages/(.*)$`      | `swiss_student_location/src/pages/$1`       |
+The mechanism is similar with the Vitest test framework, it is contained in the `vite.config.js` file.
 
 ## Example
 
 If you want to test the HomePage contained in `swiss_student_location/src/pages/home.tsx` you need to do this import:
 ```js
-import Home from '@pages/home';
+import RealEstateApi from "@services/ApiService";
 ```
