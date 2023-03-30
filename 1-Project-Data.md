@@ -84,7 +84,6 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
 
 ### Data
 
-Example: 
 ```JSON
 [
   {
@@ -100,7 +99,6 @@ These data should come from a config file in the project. It will be required fo
 
 ### Real estate types
 
-Example
 ```JSON
 [
   {
@@ -115,13 +113,13 @@ Example
 ```JSON
 [
   {
-    "name": "Aargau",
-    "code": "AG"
+    "name": "Vaud",
+    "code": "VD"
   }
 ]
 ```
 
-### Criteria
+### Real Estate Criteria
 ```JSON
 [
   {
