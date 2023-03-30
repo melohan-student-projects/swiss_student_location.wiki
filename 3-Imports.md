@@ -26,7 +26,7 @@ You need to do this import:
 import {auth} from "@config/firebase";
 ```
 
-## Jest
+## Vitest
 
 The mechanism is similar with the Vitest test framework, it is contained in the `vite.config.js` file.
 
