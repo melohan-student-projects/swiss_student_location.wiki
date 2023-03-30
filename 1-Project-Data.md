@@ -89,29 +89,62 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
 ### Data
 
 ```JSON
-{
-  "0": {
-    "acronym": "ETML",
-    "full_name": "Ecole Technique, Ecole des métiers de Lausanne",
-    "code": "1004",
-    "city": "Lausanne",
-    "canton": "VD"
+  {
+    "name": "CPNV",
+    "location": "Sainte-Croix"
   },
-  "1": {
-    "acronym": "CPNV",
-    "full_name": "Centre professionnel du Nord vaudois",
-    "code": "1406",
-    "city": "Yverdon-les-Bains",
-    "canton": "VD"
+  {
+    "name": "HEIG-VD",
+    "location": "Yverdon-les-Bains"
   },
-  "2": {
-    "acronym": "HE-Arc",
-    "full_name": "Haute école d'ingénierie et d'architecture de Fribourg",
-    "code": "1029",
-    "city": "Fribourg",
-    "canton": "FR"
+  {
+    "name": "EPFL",
+    "location": "Lausanne"
+  },
+  {
+    "name": "ETH Zurich",
+    "location": "Zurich"
+  },
+  {
+    "name": "University of Basel",
+    "location": "Basel"
+  },
+  {
+    "name": "University of Bern",
+    "location": "Bern"
+  },
+  {
+    "name": "University of Geneva",
+    "location": "Geneva"
+  },
+  {
+    "name": "University of Lausanne",
+    "location": "Lausanne"
+  },
+  {
+    "name": "University of Lucerne",
+    "location": "Lucerne"
+  },
+  {
+    "name": "University of Neuchâtel",
+    "location": "Neuchâtel"
+  },
+  {
+    "name": "University of St. Gallen",
+    "location": "St. Gallen"
+  },
+  {
+    "name": "University of Zurich",
+    "location": "Zurich"
+  },
+  {
+    "name": "University of Fribourg",
+    "location": "Fribourg"
+  },
+  {
+    "name": "University of Lugano",
+    "location": "Lugano"
   }
-}
 ```
 
 
