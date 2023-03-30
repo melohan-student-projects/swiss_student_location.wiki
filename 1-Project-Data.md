@@ -131,32 +131,110 @@ These data should come from a config file in the project. It will be required fo
 ### Canton
 > From config file in project
 ```JSON
-{
-  "ZH": "Zürich",
-  "BE": "Bern",
-  "LU": "Luzern",
-  "UR": "Uri",
-  "SZ": "Schwyz",
-  "OW": "Obwalden",
-  "NW": "Nidwalden",
-  "GL": "Glarus",
-  "ZG": "Zug",
-  "FR": "Fribourg",
-  "SO": "Solothurn",
-  "BS": "Basel-Stadt",
-  "BL": "Basel-Landschaft",
-  "SH": "Schaffhausen",
-  "AR": "Appenzell Ausserrhoden",
-  "AI": "Appenzell Innerrhoden",
-  "SG": "St. Gallen",
-  "GR": "Graubünden",
-  "AG": "Aargau",
-  "TG": "Thurgau",
-  "TI": "Ticino",
-  "VD": "Vaud",
-  "VS": "Valais",
-  "NE": "Neuchâtel",
-  "GE": "Genève",
-  "JU": "Jura"
-}
+[
+  {
+    "name": "Aargau",
+    "code": "AG"
+  },
+  {
+    "name": "Appenzell Ausserrhoden",
+    "code": "AR"
+  },
+  {
+    "name": "Appenzell Innerrhoden",
+    "code": "AI"
+  },
+  {
+    "name": "Basel-Landschaft",
+    "code": "BL"
+  },
+  {
+    "name": "Basel-Stadt",
+    "code": "BS"
+  },
+  {
+    "name": "Bern",
+    "code": "BE"
+  },
+  {
+    "name": "Fribourg",
+    "code": "FR"
+  },
+  {
+    "name": "Geneva",
+    "code": "GE"
+  },
+  {
+    "name": "Glarus",
+    "code": "GL"
+  },
+  {
+    "name": "Graubünden",
+    "code": "GR"
+  },
+  {
+    "name": "Jura",
+    "code": "JU"
+  },
+  {
+    "name": "Lucerne",
+    "code": "LU"
+  },
+  {
+    "name": "Neuchâtel",
+    "code": "NE"
+  },
+  {
+    "name": "Nidwalden",
+    "code": "NW"
+  },
+  {
+    "name": "Obwalden",
+    "code": "OW"
+  },
+  {
+    "name": "Schaffhausen",
+    "code": "SH"
+  },
+  {
+    "name": "Schwyz",
+    "code": "SZ"
+  },
+  {
+    "name": "Solothurn",
+    "code": "SO"
+  },
+  {
+    "name": "St. Gallen",
+    "code": "SG"
+  },
+  {
+    "name": "Thurgau",
+    "code": "TG"
+  },
+  {
+    "name": "Ticino",
+    "code": "TI"
+  },
+  {
+    "name": "Uri",
+    "code": "UR"
+  },
+  {
+    "name": "Valais",
+    "code": "VS"
+  },
+  {
+    "name": "Vaud",
+    "code": "VD"
+  },
+  {
+    "name": "Zug",
+    "code": "ZG"
+  },
+  {
+    "name": "Zürich",
+    "code": "ZH"
+  }
+]
 ```
