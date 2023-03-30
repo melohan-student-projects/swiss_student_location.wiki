@@ -84,7 +84,7 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
 |---|---|
 | One school  | `GET /institutions/{id}` |
 | All schools | `GET /institutions`      |
-| One school get by acronym | `GET /institutions?name=cpnv`|
+| One school get by acronym | `GET /institutions?name=CPNV`|
 
 ### Data
 
