@@ -121,17 +121,59 @@ These data should come from a config file in the project. It will be required fo
 ### Real estate types
 
 ```JSON
-{
-  "0": "studio",
-  "1": "room",
-  "2": "flat"
-}
+  {
+    "name": "Studio",
+    "code": "STU"
+  },
+  {
+    "name": "Appartement",
+    "code": "APP"
+  },
+  {
+    "name": "Colocation",
+    "code": "COL"
+  },
+  {
+    "name": "Chambre étudiante",
+    "code": "CHA"
+  },
+  {
+    "name": "Maison",
+    "code": "MAI"
+  },
+  {
+    "name": "Villa",
+    "code": "VIL"
+  },
+  {
+    "name": "Terrain",
+    "code": "TER"
+  },
+  {
+    "name": "1-bedroom",
+    "code": "1B"
+  },
+  {
+    "name": "2-bedroom",
+    "code": "2B"
+  },
+  {
+    "name": "3-bedroom",
+    "code": "3B"
+  },
+  {
+    "name": "4-bedroom",
+    "code": "4B"
+  },
+  {
+    "name": "5-bedroom",
+    "code": "5B"
+  }
 ```
 
 ### Canton
 > From config file in project
 ```JSON
-[
   {
     "name": "Aargau",
     "code": "AG"
@@ -236,5 +278,4 @@ These data should come from a config file in the project. It will be required fo
     "name": "Zürich",
     "code": "ZH"
   }
-]
 ```
