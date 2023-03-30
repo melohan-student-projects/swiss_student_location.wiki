@@ -44,19 +44,36 @@ Rental properties: `availability_date`, `type`, `surface`, range between two `re
     "latitude": " 2.17403"
   },
   "rental_properties": {
-    "status": "available",
-    "availability_date": "01-05-2023",
-    "type": "studio",
-    "description": "Les charges comprennent 50CHF pour l'abonnement internet et la TV.",
-    "surface": 25.0,
-    "rooms": 1.5,
-    "furnished": true,
-    "rent": 700,
-    "charges": 200,
-    "flat_sharing": false,
-    "parking_available": true,
-    "parking_rent": 100
-  }
+   "status": "available",
+"availability_date": "01-05-2023",
+"type": "studio",
+"description": "Les charges comprennent 50CHF pour l'abonnement internet et la TV.",
+"surface": 25,
+"rooms": 1.5,
+"furnished": true,
+"rent": 700,
+"charges": 200,
+"flat_sharing": false,
+"kitchen_equipped": true,
+"bathroom_private": true,
+"laundry": true,
+"internet": true,
+"balcony": true,
+"celler": true,
+"pets": true,
+"accessibility": true,
+"airconditioning": true,
+"parking_available": true,
+"parking_rent": 100
+  },
+"photos": [
+"[/src/assets/images/photos/apartment1_1.jpg](http://localhost:3000/src/assets/images/photos/apartment1_1.jpg)",
+"[/src/assets/images/photos/apartment1_2.jpg](http://localhost:3000/src/assets/images/photos/apartment1_2.jpg)",
+"[/src/assets/images/photos/apartment1_3.jpg](http://localhost:3000/src/assets/images/photos/apartment1_3.jpg)",
+"[/src/assets/images/photos/apartment1_4.jpg](http://localhost:3000/src/assets/images/photos/apartment1_4.jpg)",
+"[/src/assets/images/photos/apartment1_5.jpg](http://localhost:3000/src/assets/images/photos/apartment1_5.jpg)"
+]
+}
 }
 ```
 
